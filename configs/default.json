@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "text_components": 48,
+  "max_tfidf_features": 10000,
+  "preference": {
+    "learning_rate": 0.08,
+    "prior_strength": 0.04,
+    "steps_per_feedback": 8
+  },
+  "simulation": {
+    "feedback_steps": [
+      0,
+      5,
+      10,
+      20,
+      40,
+      80
+    ],
+    "heldout_pairs": 400,
+    "candidate_pairs": 100
+  }
+}

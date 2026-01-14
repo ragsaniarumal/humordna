@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humordna"
+version = "1.0.0"
+description = "Personalized meme recommendation from pairwise feedback"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "scipy>=1.10",
+  "joblib>=1.3",
+  "pillow>=10.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+vision = ["torch>=2.1", "transformers>=4.40"]
+app = ["streamlit>=1.30"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
