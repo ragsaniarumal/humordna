@@ -1,4 +1,4 @@
-# HumorDNA
+# HumorDNA - Personalized Meme Recommendation from Pairwise Feedback
 
 **Personalized meme recommendation from pairwise human feedback**
 
